@@ -1,0 +1,105 @@
+{
+  "title": "Karty zwykłe 19–24",
+  "status": "integrated",
+  "generator": "built-in image_gen",
+  "sources": [
+    {
+      "title": "Musicca — włoskie terminy muzyczne",
+      "url": "https://www.musicca.com/pl/terminy-muzyczne",
+      "covers": [
+        "andante",
+        "mezzo-forte",
+        "da-capo"
+      ]
+    },
+    {
+      "title": "Open Music Theory — Other Rhythmic Essentials",
+      "url": "https://viva.pressbooks.pub/openmusictheorycopy/chapter/other-rhythmic-essentials/",
+      "covers": [
+        "triola",
+        "synkopa"
+      ]
+    },
+    {
+      "title": "Open Music Theory — Triads",
+      "url": "https://viva.pressbooks.pub/openmusictheory/chapter/triads/",
+      "covers": [
+        "akord"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "andante",
+      "name": "Andante",
+      "detail": "Tempo · w tempie spokojnego kroku",
+      "description": "Gdy widzisz andante, graj w tempie spokojnego spaceru. Wyobraź sobie, że przemierzasz zieloną krainę, stawiając równe, niespieszne kroki na kamiennej ścieżce.",
+      "wiki": "Tempo_(muzyka)",
+      "alt": "Morelowy slime z zielonym kiełkiem spokojnie spaceruje po kamiennej ścieżce w słonecznej zielonej krainie.",
+      "accent": "#a9e57d",
+      "number": 19,
+      "asset": "andante.png",
+      "prompt": "Use case: stylized-concept. Create ONE square collectible card illustration for Edi's Quest Log, Andante. Original cute fantasy jelly creature, a squat apricot-orange walking dumpling slime with two oversized rounded jelly feet and a sprout antenna, cheerful relaxed face, strolling at an easy steady walking pace along a winding cream pebble path through soft rolling emerald grass, chunky stylized flower buds and azure sky. Clear alternating footsteps, not running. Polished stylized 3D game key art, glossy translucent gummy material, expressive simple face, playful original creature design with the appeal of Slime Rancher, toy-like sculptural scenery, bold readable silhouette, saturated yet harmonious fresh green, apricot, cream and sky blue. Single creature centered, entire body and feet inside central 70 percent, generous scene around, square full-bleed art. No text, no musical notation, no logo, no card frame, no interface, no realistic animal anatomy. Match the polished friendly jelly material and clean composition of existing collectible cards, not photorealistic."
+    },
+    {
+      "id": "mezzo-forte",
+      "name": "Mezzo forte",
+      "detail": "Dynamika · umiarkowanie głośno · mf",
+      "description": "Gdy widzisz mf, zagraj umiarkowanie głośno. Wyobraź sobie, że śpiewasz na małej scenie pewnym, swobodnym głosem, który dobrze słychać w całym amfiteatrze.",
+      "wiki": "Dynamika_(muzyka)",
+      "alt": "Złocisty kwiatowy slime śpiewa z grzybkowej sceny w ciepłym terakotowym amfiteatrze.",
+      "accent": "#ffc85c",
+      "number": 20,
+      "asset": "mezzo-forte.png",
+      "prompt": "Use case: stylized-concept. ONE original square collectible creature illustration for Edi's Quest Log, musical concept MEZZO FORTE, moderately loud, warm confident voice rather than shouting. A lovable butter-yellow translucent jelly creature shaped like a rounded six-petal bell flower, tiny berry-colored feet, proudly singing from a peach mushroom-shaped outdoor stage. From its open smiling mouth float three medium-sized peach and gold luminous sound rings, restrained and balanced, not explosions. Soft terracotta amphitheatre with chunky rounded steps and a few simple botanical shapes, pale warm ivory sky. Stylized polished 3D game key art like collectible jelly companions, glossy gummy highlights, strong silhouette, simple expressive face, original fantasy character not an animal, harmonious mustard yellow, coral, terracotta, cream, deep cherry accents. Creature and all important props centered within middle 70 percent, square full bleed, scenery reaches edges. No text, letters, logos, frame, musical glyphs, UI, watermark, realistic anatomy."
+    },
+    {
+      "id": "triola",
+      "name": "Triola",
+      "detail": "Rytm · trzy równe części zamiast dwóch",
+      "description": "Gdy widzisz triolę ósemkową, zagraj trzy równe dźwięki w czasie, który zwykle zajmują dwie ósemki. Wyobraź sobie, że podczas jednego obrotu podniebnej karuzeli wykonujesz trzy równe podskoki.",
+      "wiki": "Triola",
+      "alt": "Trzy koralowe slime’y rozmieszczone równomiernie na jednej kremowej obręczy unoszą się nad podniebnymi wyspami.",
+      "accent": "#91d9ff",
+      "number": 21,
+      "asset": "triola.png",
+      "prompt": "Use case: stylized-concept. Create ONE square full bleed collectible card artwork for musical TRIPLET, Triola, Edi's Quest Log. Three tiny matching coral-red jelly satellite creatures with joyful individual faces orbit a single floating pale cream ring like a miniature carousel. Exactly three creatures evenly spaced around ONE ring, ring tilted in perspective, all three faces clearly visible, grouped as one unit. Pale blue airy sky, pillowy white cloud islands and a calm turquoise lagoon far below. Design is fantasy slime companion game art, original, polished chunky toy-like stylized 3D, translucent candy jelly with bright soft specular highlights, simple large dark eyes, round shapes, clean clear silhouette. Palette predominantly sky blue, warm coral, cream, small sea green accents. Make single ring and all three creatures centered and completely within middle 70 percent of square, ring does not reach borders. Composition has space but no blank bands, scenic background all the way to edges. No text or numerals, no notation, no logos, no interface, no card border, no realistic animals."
+    },
+    {
+      "id": "synkopa",
+      "name": "Synkopa",
+      "detail": "Rytm · akcent w nieoczekiwanym miejscu",
+      "description": "Gdy grasz synkopę, akcentujesz słabszą część taktu lub moment między uderzeniami pulsu. Wyobraź sobie, że tańczysz na świecącej podłodze i robisz zaskakujący podskok pomiędzy równymi krokami.",
+      "wiki": "Synkopa_(muzyka)",
+      "alt": "Limonkowy zygzakowaty slime tańczy, trafiając w mały świecący romb pomiędzy dużymi płytkami neonowej podłogi.",
+      "accent": "#c3ed43",
+      "number": 22,
+      "asset": "synkopa.png",
+      "prompt": "Use case: stylized-concept. ONE square original collectible creature illustration for Edi's Quest Log, SYNCOPATION. A springy electric-lime translucent jelly creature shaped like a soft asymmetric zigzag with a single broad smiling face and tiny plum arms, dancing sideways in midair, one foot tapping a small glowing orange diamond BETWEEN the large evenly spaced dark floor tiles of a futuristic dance floor. The offset diamond has a small sharp warm spark, other large tiles show steady soft light. Tilted dynamic pose, clearly one dancing fantasy creature, not star shaped, not a drum, no second character. Chunky stylized playful arcade scenery, deep ink navy backdrop, hot orange floor, acid green jelly, restrained magenta accents. Polished glossy 3D toy/game key art, expressive friendly face, clean sculptural shapes, bright gummy reflections. Center the creature, little spark and relevant floor tiles in central 70 percent; plenty of visual breathing room, square full bleed environment. No text, musical notes, symbols, numbers, interface, frame, watermark, animal anatomy."
+    },
+    {
+      "id": "akord",
+      "name": "Akord",
+      "detail": "Harmonia · kilka dźwięków razem",
+      "description": "Gdy grasz akord, łączysz co najmniej trzy różne dźwięki we wspólne brzmienie. Spróbuj nacisnąć jednocześnie do, mi i sol. Wyobraź sobie, że uruchamiasz trzy kryształy naraz, a ich światła łączą się w jedną kulę.",
+      "wiki": "Akord",
+      "alt": "Trójgłowy kryształowy slime łączy różowy, błękitny i złoty promień we wspólną świetlistą kulę w śnieżnym ogrodzie.",
+      "accent": "#f7b2da",
+      "number": 23,
+      "asset": "akord.png",
+      "prompt": "Use case: stylized-concept. ONE original square collectible fantasy creature artwork for Edi's Quest Log, CHORD, Akord. One magical translucent jelly organism composed of THREE fused chunky rounded crystal towers growing from a shared small body, with three joyful cute faces, short medium and tall heads, colored strawberry pink, icy blue and honey gold. All three heads simultaneously release three colored soft light beams upward, meeting in a single pearly luminous sphere above the creature, visual metaphor different pitches sounding together. Tiny matching stubby feet on a softly faceted ivory stone dais, imaginative snowy crystal garden, warm cream and dusty rose sky, simple snow drifts and a few gem shaped plants. Polished sculptural 3D game key art, glossy gummy glass not hard realistic gemstone, original friendly collectible monster, broad readable shapes, appealing eyes and smiles. All three heads, sphere and whole body inside central 70 percent, generous frame clearance, square full bleed. No text, symbols, numerals, interface, logo, border, realistic animal anatomy. Avoid floating orbiting separate creatures, stairs and arpeggio imagery."
+    },
+    {
+      "id": "da-capo",
+      "name": "Da capo",
+      "detail": "Budowa utworu · wróć do początku · D.C.",
+      "description": "Gdy widzisz D.C., wróć do początku utworu i zagraj ponownie. Wyobraź sobie, że zawracasz na pustynnej ścieżce i wskakujesz z powrotem pod bramkę, od której zaczęła się twoja przygoda.",
+      "wiki": "Da_capo",
+      "alt": "Turkusowy slime w kształcie bumerangu zawraca na pustynnej ścieżce ku koralowej bramce z flagą.",
+      "accent": "#72e6d0",
+      "number": 24,
+      "asset": "da-capo.png",
+      "prompt": "Use case: stylized-concept. Create ONE square full bleed collectible game illustration for musical DA CAPO, returning to the start, Edi's Quest Log. A cheerful original glossy teal jelly creature with a soft rounded boomerang crescent silhouette and two little golden antennae springs back toward a small coral starting arch with a tiny plain checkered flag. A cream path makes a clearly readable horseshoe U-turn behind the creature and leads back to that same arch. Fantasy warm sunset desert with rounded apricot sand dunes, terra cotta rock bubbles and oversized stylized mint succulent plants. Original adorable monster, not realistic animal, exuberant face, big simple dark eyes, tiny jelly hands and feet, playful squash stretch. Polished toy-like 3D game key art with translucent jelly speculars, clear bold rounded forms, palette teal, apricot, coral and soft gold, no purple. Place creature AND starting arch close together centrally within middle 70 percent of image, path around them, environmental background to all edges. No written words, letters or numerals, no musical notation, no logos, no card border or UI, no watermark. Clear readable scene, not a racing vehicle or snail."
+    }
+  ]
+}

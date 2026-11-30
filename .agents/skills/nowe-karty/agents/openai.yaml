@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nowe karty Edi’s Quest Log"
+  short_description: "Sześć kart ze slime’ami i podglądem do akceptacji"
+  default_prompt: "Użyj $nowe-karty, aby przygotować kolejne 6 kart zwykłych z ilustracjami i opisami do zatwierdzenia."
