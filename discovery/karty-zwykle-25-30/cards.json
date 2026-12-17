@@ -1,0 +1,117 @@
+{
+  "title": "Karty zwykłe 25–30",
+  "status": "awaiting_approval",
+  "generator": "built-in image_gen",
+  "sources": [
+    {
+      "title": "Open University — An introduction to music theory",
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=1791&printable=1",
+      "covers": [
+        "oktawa"
+      ]
+    },
+    {
+      "title": "MacEwan University — Accidentals and Enharmonics",
+      "url": "https://openbooks.macewan.ca/introtomusictheory/chapter/accidentals-and-enharmonics/",
+      "covers": [
+        "krzyzyk",
+        "bemol"
+      ]
+    },
+    {
+      "title": "Musicca — Portato",
+      "url": "https://www.musicca.com/dictionary/italian/portato",
+      "covers": [
+        "portato"
+      ]
+    },
+    {
+      "title": "Yamaha — What effect do the pedals have?",
+      "url": "https://faq.yamaha.com/ca/s/article/000001613",
+      "covers": [
+        "pedal-forte"
+      ]
+    },
+    {
+      "title": "Musicca — Włoskie terminy muzyczne",
+      "url": "https://www.musicca.com/pl/terminy-muzyczne",
+      "covers": [
+        "a-tempo"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "oktawa",
+      "name": "Oktawa",
+      "number": 25,
+      "detail": "Interwały · od do do następnego do",
+      "description": "Zagraj do, a potem następne do wyżej — dzieli je oktawa. Wyobraź sobie, że rozmawiasz z dużym i małym slime’em z tej samej rodziny: jeden odpowiada ci niskim głosem, a drugi wysokim.",
+      "wiki": "Oktawa_(interwał)",
+      "alt": "Duży granatowy i mały błękitny slime z podobnymi rogami śpiewają do siebie pod złotym łukiem w terakotowym kanionie.",
+      "accent": "#91cfff",
+      "asset": "oktawa.png",
+      "prompt": "Use case: stylized-concept. Asset type: one square full-bleed collectible creature artwork for Edi's Quest Log, for a 9-year-old pianist. Style: original fantasy slime companions with the appealing game-character design language of Slime Rancher and Pokemon, no existing characters. Polished stylized 3D game key art, glossy translucent gummy jelly with soft chunky shapes and bright specular highlights, expressive dark eyes, joyful faces, playful sculpture-like environment. Not realistic animals. Main characters, face, full action and key props comfortably INSIDE CENTRAL 70 PERCENT OF THE SQUARE, camera pulled back to show surroundings, at least 15 percent scenery clearance on every side. Scenery fills edges. No words, lettering, numerals, musical symbols, logos, UI, card frame or watermark. Concept OCTAVE, same musical note in low and high registers. Exactly TWO sibling fantasy slimes, a big round navy-blue jelly creature and a tiny round sky-blue one, both with identical adorable pair of curled cream horns and star-shaped peach cheek markings. Big and tiny siblings face each other and sing; a SINGLE broad luminous golden arc joins them overhead. Both entirely visible and close together in center. Warm terracotta canyon in daylight, buttery sandy ground with oversized cobalt succulent buds, peach sky. Composed and cheerful, not a race, not a staircase. Palette warm sandstone and deep blue with golden light. Not crystal towers, no third creature."
+    },
+    {
+      "id": "krzyzyk",
+      "name": "Krzyżyk",
+      "number": 26,
+      "detail": "Zapis nutowy · o półton wyżej · ♯",
+      "description": "Gdy widzisz ♯ przy nucie, zagraj dźwięk o półton wyższy od jego podstawowej wysokości. Na klawiaturze wybierz najbliższy klawisz po prawej, biały lub czarny. Wyobraź sobie, że sprężynowa platforma unosi cię dokładnie o jeden mały stopień.",
+      "wiki": "Krzyżyk",
+      "alt": "Wiśniowy kwadratowy slime z magnetycznymi czułkami wchodzi ze sprężynowej platformy na sąsiedni, odrobinę wyższy poziom w miętowym warsztacie.",
+      "accent": "#ff9a94",
+      "asset": "krzyzyk.png",
+      "prompt": "Use case: stylized-concept. Asset type: one square full-bleed collectible creature artwork for Edi's Quest Log, for a 9-year-old pianist. Style: original fantasy slime companions with the appealing game-character design language of Slime Rancher and Pokemon, no existing characters. Polished stylized 3D game key art, glossy translucent gummy jelly with soft chunky shapes and bright specular highlights, expressive dark eyes, joyful faces, playful sculpture-like environment. Not realistic animals. Main characters, face, full action and key props comfortably INSIDE CENTRAL 70 PERCENT OF THE SQUARE, camera pulled back to show surroundings, at least 15 percent scenery clearance on every side. Scenery fills edges. No words, lettering, numerals, musical symbols, logos, UI, card frame or watermark. Concept SHARP, lift by one tiny step. A cherry-red translucent jelly creature with a rounded square body, a wide face with OPEN curious eyes, two toy magnetic U-shaped antennae and small mitten hands, is lifted just ONE small level by a chunky mint-green spring platform beside a slightly higher cream ledge. One boot already reaches the immediately adjacent higher ledge; a tiny gap conveys a single step up. Sunny fantasy botanical workshop, buttery yellow sky, mint mechanisms and red-orange giant flower buds, warm floor. Character looks eager and brave. No staircase, no rocket, no arrows. Palette cherry red, mint, butter yellow and cream. Simple clear central action."
+    },
+    {
+      "id": "bemol",
+      "name": "Bemol",
+      "number": 27,
+      "detail": "Zapis nutowy · o półton niżej · ♭",
+      "description": "Gdy widzisz ♭ przy nucie, zagraj dźwięk o półton niższy od jego podstawowej wysokości. Na klawiaturze wybierz najbliższy klawisz po lewej, biały lub czarny. Wyobraź sobie, że miękko lądujesz na poduszce dokładnie o jeden mały stopień niżej.",
+      "wiki": "Bemol",
+      "alt": "Różowy slime o kształcie złożonego parasola delikatnie opada na sąsiednią niższą błękitną poduszkę w zielonym ogrodzie.",
+      "accent": "#efb8e3",
+      "asset": "bemol.png",
+      "prompt": "Use case: stylized-concept. Asset type: one square full-bleed collectible creature artwork for Edi's Quest Log, for a 9-year-old pianist. Style: original fantasy slime companions with the appealing game-character design language of Slime Rancher and Pokemon, no existing characters. Polished stylized 3D game key art, glossy translucent gummy jelly with soft chunky shapes and bright specular highlights, expressive dark eyes, joyful faces, playful sculpture-like environment. Not realistic animals. Main characters, face, full action and key props comfortably INSIDE CENTRAL 70 PERCENT OF THE SQUARE, camera pulled back to show surroundings, at least 15 percent scenery clearance on every side. Scenery fills edges. No words, lettering, numerals, musical symbols, logos, UI, card frame or watermark. Concept FLAT, lower by one tiny step. A mauve-pink jelly creature shaped like a soft folded umbrella or origami petal, dreamy OPEN big dark eyes and stubby pale lilac feet, floats gently down from a cream rock ledge onto an IMMEDIATELY ADJACENT lower sky-blue cushion, just ONE SMALL STEP lower. One foot just touches cushion. A small curled jelly canopy is part of the creature's own silhouette, not a realistic umbrella accessory. Enchanted lush green garden after rain, giant fresh green rounded leaves, shallow reflective pools and brilliant blue sky. Soft candy pink, fresh greens, cream and sky blue. No slide, no stairs, no falling from height, no animals, no arrows. Center character and both nearby levels."
+    },
+    {
+      "id": "portato",
+      "name": "Portato",
+      "number": 28,
+      "detail": "Artykulacja · delikatnie oddzielone dźwięki",
+      "description": "Gdy grasz portato, delikatnie oddzielaj kolejne dźwięki, zachowując płynność melodii. Wyobraź sobie, że prowadzisz miękki, galaretowaty pociąg: wagoniki jadą razem, ale zostawiasz między nimi małe odstępy.",
+      "wiki": "Portato",
+      "alt": "Trzy brzoskwiniowo-malinowe wagoniki-slime’y jadą po torze przez jesienny las, zachowując małe odstępy między sobą.",
+      "accent": "#ffc28b",
+      "asset": "portato.png",
+      "prompt": "Use case: stylized-concept. Asset type: one square full-bleed collectible creature artwork for Edi's Quest Log, for a 9-year-old pianist. Style: original fantasy slime companions with the appealing game-character design language of Slime Rancher and Pokemon, no existing characters. Polished stylized 3D game key art, glossy translucent gummy jelly with soft chunky shapes and bright specular highlights, expressive dark eyes, joyful faces, playful sculpture-like environment. Not realistic animals. Main characters, face, full action and key props comfortably INSIDE CENTRAL 70 PERCENT OF THE SQUARE, camera pulled back to show surroundings, at least 15 percent scenery clearance on every side. Scenery fills edges. No words, lettering, numerals, musical symbols, logos, UI, card frame or watermark. Concept PORTATO, gently separated but flowing. A whimsical tiny jelly TRAIN CREATURE, exactly THREE soft connected carriages shaped like rounded peach and raspberry mochi pillows, each with a small friendly expressive face and tiny cream disc wheels. The pillow carriages have visibly SMALL EQUAL AIR GAPS connected only by thin flexible golden couplers. The train rolls gently on a smooth curved brass rail through a warm red autumn forest of oversized soft sculptural orange leaves. Clear unhurried soft bouncing movement, no speed streaks. Side three-quarter view with whole train centrally visible, generous framing. Palette raspberry, peach, russet orange, forest olive and golden cream. No staircase, no orbit ring, no robot realism. Distinct from a string of touching slimes."
+    },
+    {
+      "id": "pedal-forte",
+      "name": "Pedał forte",
+      "number": 29,
+      "detail": "Technika · prawy pedał · dłuższe wybrzmienie",
+      "description": "Gdy wciskasz prawy pedał fortepianu, pozwalasz dźwiękom wybrzmiewać także po puszczeniu klawiszy. Wyobraź sobie, że zapalasz świetlne nasionka, które nadal unoszą się i świecą, gdy już cofniesz dłoń.",
+      "wiki": "Pianino#Pedały_pianina",
+      "alt": "Perłowy skrzydlaty duszek-slime naciska mosiężny pedał, a złote świetlne nasionka unoszą się za nim w omszałej szklarni.",
+      "accent": "#c9e8bc",
+      "asset": "pedal-forte.png",
+      "prompt": "Use case: stylized-concept. Asset type: one square full-bleed collectible creature artwork for Edi's Quest Log, for a 9-year-old pianist. Style: original fantasy slime companions with the appealing game-character design language of Slime Rancher and Pokemon, no existing characters. Polished stylized 3D game key art, glossy translucent gummy jelly with soft chunky shapes and bright specular highlights, expressive dark eyes, joyful faces, playful sculpture-like environment. Not realistic animals. Main characters, face, full action and key props comfortably INSIDE CENTRAL 70 PERCENT OF THE SQUARE, camera pulled back to show surroundings, at least 15 percent scenery clearance on every side. Scenery fills edges. No words, lettering, numerals, musical symbols, logos, UI, card frame or watermark. Concept SUSTAIN PEDAL, light continues glowing after a touch. One original pearly ivory jelly spirit with broad soft scalloped manta-like wings, a rounded happy face with wide open indigo eyes, two short limbs and dangling transparent ribbon tails, hovers inside an enchanted moss greenhouse. Its one soft foot gently depresses a single large BRASS FOOT PEDAL on the ground, piano-pedal shaped with a rounded elongated toe. Above it a trail of small golden lantern seeds continues to glow and float in the air behind a lifted jelly hand, visual metaphor lingering resonance. SINGLE pedal, no whole piano. Central character AND pedal and glowing seeds all inside central 70 percent. Dappled deep emerald moss, amber light, ivory pearlescent jelly, subtle sapphire in glass roof, magical evening. Clearly fantastical jelly, no realistic stingray animal."
+    },
+    {
+      "id": "a-tempo",
+      "name": "A tempo",
+      "number": 30,
+      "detail": "Tempo · wróć do poprzedniego tempa",
+      "description": "Gdy widzisz a tempo po zwolnieniu lub przyspieszeniu, wróć do wcześniejszego tempa gry. Wyobraź sobie, że po krótkim przystanku znów maszerujesz przy metronomie, odzyskując ten sam miarowy krok co wcześniej.",
+      "wiki": "Tempo_(muzyka)",
+      "alt": "Złocisty slime w niebieskich bucikach maszeruje obok drewnianego metronomu, niosąc błękitną wstęgę w równych pętlach.",
+      "accent": "#f8d46e",
+      "asset": "a-tempo.png",
+      "prompt": "Use case: stylized-concept. Asset type: one square full-bleed collectible creature artwork for Edi's Quest Log, for a 9-year-old pianist. Style: original fantasy slime companions with the appealing game-character design language of Slime Rancher and Pokemon, no existing characters. Polished stylized 3D game key art, glossy translucent gummy jelly with soft chunky shapes and bright specular highlights, expressive dark eyes, joyful faces, playful sculpture-like environment. Not realistic animals. Main characters, face, full action and key props comfortably INSIDE CENTRAL 70 PERCENT OF THE SQUARE, camera pulled back to show surroundings, at least 15 percent scenery clearance on every side. Scenery fills edges. No words, lettering, numerals, musical symbols, logos, UI, card frame or watermark. Concept A TEMPO, return to a steady pace. One charming mustard-gold jelly creature shaped like a tiny rounded clockwork lantern with two curled rounded jelly ears, simple delighted OPEN dark eyes, small dark blue boots, confidently walks beside ONE oversized friendly wooden METRONOME, pendulum visible, no scale text or numerals. Creature holds a loose sky-blue ribbon that was wavy behind it and now forms evenly spaced gentle loops matching its regular footsteps on the path. Cozy fantastical workshop garden of cobalt rounded domes, ivory floor and large sculptural lemon blossoms, cool daylight. Palette golden amber jelly, rich cobalt blue, ivory, small red pendulum bob. Whole character and metronome close together centered within middle 70 percent, no running, no race flags, no spiral shell, no text."
+    }
+  ]
+}
