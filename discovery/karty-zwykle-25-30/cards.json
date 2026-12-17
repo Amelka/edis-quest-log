@@ -1,6 +1,6 @@
 {
   "title": "Karty zwykłe 25–30",
-  "status": "awaiting_approval",
+  "status": "integrated",
   "generator": "built-in image_gen",
   "sources": [
     {
@@ -95,7 +95,7 @@
       "number": 29,
       "detail": "Technika · prawy pedał · dłuższe wybrzmienie",
       "description": "Gdy wciskasz prawy pedał fortepianu, pozwalasz dźwiękom wybrzmiewać także po puszczeniu klawiszy. Wyobraź sobie, że zapalasz świetlne nasionka, które nadal unoszą się i świecą, gdy już cofniesz dłoń.",
-      "wiki": "Pianino#Pedały_pianina",
+      "wiki": "Pianino",
       "alt": "Perłowy skrzydlaty duszek-slime naciska mosiężny pedał, a złote świetlne nasionka unoszą się za nim w omszałej szklarni.",
       "accent": "#c9e8bc",
       "asset": "pedal-forte.png",
